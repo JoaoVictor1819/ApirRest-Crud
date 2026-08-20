@@ -1,0 +1,10 @@
+services:
+  mysql:
+    image: 'mysql'
+    environment:
+      - 'MYSQL_DATABASE=api-demo'
+      - 'MYSQL_PASSWORD=1234'
+      - 'MYSQL_ROOT_PASSWORD=1234'
+      - 'MYSQL_USER=mysql'
+    ports:
+      - '3309:3306'
